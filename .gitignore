@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local databases (any path you pick in DATABASE_PATH), logs and build output
+*.db
+*.db-*
+*.sqlite
+logs/
+web/dist/
+coverage/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+server/.env.local
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

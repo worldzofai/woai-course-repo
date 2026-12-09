@@ -1,0 +1,16 @@
+name,category,price,description,available
+Sourdough loaf,Bread,6.50,"Naturally leavened, 24-hour ferment",yes
+Seeded rye,Bread,7.00,"Rye, sunflower and pumpkin seeds",yes
+Baguette,Bread,3.20,Baked three times a day,yes
+Butter croissant,Pastry,2.80,"French butter, laminated by hand",yes
+Pain au chocolat,Pastry,3.10,Two bars of dark chocolate,yes
+Almond croissant,Pastry,3.60,Twice-baked with frangipane,yes
+Cinnamon bun,Pastry,3.40,"Cardamom dough, cinnamon sugar",yes
+Lemon tart,Cakes,4.50,"Sweet pastry, lemon curd",yes
+Carrot cake slice,Cakes,4.20,Cream cheese frosting,yes
+Chocolate cake (whole),Cakes,32.00,"Serves 10, order 48 hours ahead",preorder
+Flat white,Coffee,3.30,Double shot,yes
+Filter coffee,Coffee,2.60,Rotating single origin,yes
+Hot chocolate,Drinks,3.50,Oat milk available,yes
+"Soup of the day, with bread",Lunch,7.50,Ask at the counter,weekdays
+Sandwich of the week,Lunch,8.00,"On our focaccia, vegetarian option",weekdays
