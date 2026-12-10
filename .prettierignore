@@ -1,0 +1,12 @@
+node_modules/
+package-lock.json
+web/dist/
+coverage/
+*.db
+logs/
+server/legacy/
+web/src/legacy/
+server/schema.sql
+instructor/
+*.md
+samples/

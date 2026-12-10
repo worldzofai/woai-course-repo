@@ -1,0 +1,161 @@
+[
+  {
+    "title": "Welcome to Notes",
+    "body": "This is your notes app. Write something, tag it, find it later.",
+    "tags": "getting-started",
+    "created_at": "2025-03-10T09:00:00.000Z",
+    "updated_at": null
+  },
+  {
+    "title": "Kickoff meeting notes",
+    "body": "Goals for the quarter: ship search, clean up the API, write docs nobody has time for.",
+    "tags": "work,meetings",
+    "created_at": "2025-03-18T14:30:00.000Z",
+    "updated_at": null
+  },
+  {
+    "title": "Reading list",
+    "body": "Designing Data-Intensive Applications\nThe Pragmatic Programmer\nA Philosophy of Software Design",
+    "tags": null,
+    "created_at": "2025-04-02T19:15:00.000Z",
+    "updated_at": null
+  },
+  {
+    "title": "Sprint planning",
+    "body": "Carry over: pagination fix, empty states. New: export to CSV.",
+    "tags": "work,planning",
+    "created_at": "2025-04-14T08:45:00.000Z"
+  },
+  {
+    "title": "Bug triage checklist",
+    "body": "1. Reproduce\n2. Find the smallest failing case\n3. Write the test\n4. Fix\n5. Check nothing else broke",
+    "tags": "work,process",
+    "created_at": "2025-04-20T10:00:00.000Z"
+  },
+  {
+    "title": "Weekend hike",
+    "body": "Start early. Bring water, snacks and the paper map.",
+    "tags": "personal,outdoors",
+    "created_at": "2025-04-26T06:30:00.000Z"
+  },
+  {
+    "title": "Ideas for the team offsite",
+    "body": "Half day of demos, half day outside. Ask about the boat trip.",
+    "tags": null,
+    "created_at": "2025-05-02T16:20:00.000Z"
+  },
+  {
+    "title": "API ideas",
+    "body": "- Archive instead of delete\n- Filter by tag\n- Export as Markdown",
+    "tags": "work,api",
+    "created_at": "2025-06-11T13:05:00.000Z"
+  },
+  {
+    "title": "Groceries",
+    "body": "Milk, eggs, spinach, coffee beans, lemons",
+    "tags": "home,shopping",
+    "created_at": "2025-07-01T17:40:00.000Z"
+  },
+  {
+    "title": "Don't forget: renew passport",
+    "body": "Expires in March. Photos first, then the online form.",
+    "tags": "personal,admin",
+    "created_at": "2025-07-15T07:55:00.000Z"
+  },
+  {
+    "title": "Q3 retro",
+    "body": "Went well: fewer incidents. To improve: flaky tests, slow reviews.",
+    "tags": "work,meetings",
+    "created_at": "2025-09-30T15:00:00.000Z"
+  },
+  {
+    "title": "Café meetup with Ana",
+    "body": "Thursday 10:00 at the corner café. Bring the laptop for the demo.",
+    "tags": "personal",
+    "created_at": "2025-10-08T09:10:00.000Z"
+  },
+  {
+    "title": "Release notes draft",
+    "body": "Fixed: login loop on Safari. Added: note colors (beta).",
+    "tags": "work,docs",
+    "created_at": "2025-10-21T11:30:00.000Z"
+  },
+  {
+    "title": "Gift ideas",
+    "body": "Board game, plant, concert tickets",
+    "tags": "personal,shopping",
+    "created_at": "2025-11-12T20:05:00.000Z"
+  },
+  {
+    "title": "Year in review",
+    "body": "Shipped tags, moved to SQLite, lost the swipe-to-delete branch.",
+    "tags": "",
+    "created_at": "2025-12-28T18:00:00.000Z"
+  },
+  {
+    "title": "Dentist",
+    "body": "Check-up on the 14th at 9:30.",
+    "tags": "personal,health",
+    "created_at": "2026-01-09T08:00:00.000Z"
+  },
+  {
+    "title": "Onboarding doc outline",
+    "body": "Setup, how to run tests, where things live, who to ask.",
+    "tags": "work,docs",
+    "created_at": "2026-01-22T10:45:00.000Z"
+  },
+  {
+    "title": "Recipe: lemon pasta",
+    "body": "Pasta, lemon zest, butter, parmesan, black pepper. Save some pasta water.",
+    "tags": "home,recipes",
+    "created_at": "2026-02-07T19:30:00.000Z"
+  },
+  {
+    "title": "Month-end close",
+    "body": "Invoices sent, receipts filed, budget sheet updated.",
+    "tags": "admin",
+    "created_at": "2026-02-28T23:30:00.000Z"
+  },
+  {
+    "title": "Conference talk ideas",
+    "body": "How we test a legacy app without rewriting it.",
+    "tags": "work,talks",
+    "created_at": "2026-03-16T12:00:00.000Z"
+  },
+  {
+    "title": "Book club",
+    "body": "Next pick: something short. Vote by Friday.",
+    "tags": "personal",
+    "created_at": "2026-05-04T18:25:00.000Z"
+  },
+  {
+    "title": "Garden plan",
+    "body": "Tomatoes by the fence, herbs in pots, ask about the compost bin.",
+    "tags": "home",
+    "created_at": "2026-06-19T07:15:00.000Z"
+  },
+  {
+    "title": "Interview questions",
+    "body": "Tell me about a bug you were proud to find.\nHow do you review a big pull request?",
+    "tags": "work,hiring",
+    "created_at": "2026-08-03T09:50:00.000Z"
+  },
+  {
+    "title": "Trip packing list",
+    "body": "Passport, chargers, adapter, rain jacket, headphones",
+    "tags": "personal,travel",
+    "created_at": "2026-09-12T21:00:00.000Z"
+  },
+  {
+    "title": "Weekly review",
+    "body": "Inbox zero-ish. Three things for next week: tests, docs, the export idea.",
+    "tags": "admin",
+    "created_at": "2026-10-25T16:45:00.000Z"
+  },
+  {
+    "title": "Holiday plans",
+    "body": "Book the train early this year.",
+    "tags": "",
+    "created_at": "2026-11-30T19:20:00.000Z"
+  }
+]

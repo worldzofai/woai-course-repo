@@ -1,0 +1,38 @@
+{
+  "name": "notes-app",
+  "version": "1.4.0",
+  "private": true,
+  "description": "A small notes app: Express API, React front end, SQLite.",
+  "type": "module",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "engines": {
+    "node": "^22.13.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "start": "npm run start -w server",
+    "build": "npm run build -w web",
+    "preview": "npm run preview -w web",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:watch": "vitest",
+    "test:e2e": "vitest run --config e2e/vitest.config.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "migrate": "npm run migrate -w server",
+    "db:reset": "npm run db:reset -w server",
+    "db:schema": "npm run db:schema -w server"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}
