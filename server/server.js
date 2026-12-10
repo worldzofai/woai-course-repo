@@ -1,4 +1,5 @@
 import express from "express";
+import { healthRouter } from "./routes/health.js";
 import { notesRouter } from "./routes/notes.js";
 import { tagsRouter } from "./routes/tags.js";
 import { usersRouter } from "./routes/users.js";
@@ -25,6 +26,7 @@ export function createApp(db) {
     next();
   });
 
+  app.use("/api/health", healthRouter);
   app.use("/api/notes", notesRouter);
   app.use("/api/users", usersRouter);
   app.use("/api", tagsRouter);
