@@ -1,10 +1,10 @@
-import { databasePath, openDatabase } from "../db.js";
+import { openDatabase, migrate } from "../db.js";
 import { createApp } from "../server.js";
 
-// Tests use the local database. Run `npm run reset-db` first if the tables are missing.
+// Every test file gets its own in-memory database, so tests never touch server/notes.db.
 export function makeTestApp() {
-  const db = openDatabase(databasePath());
-  db.exec("DELETE FROM note_shares; DELETE FROM notes;");
+  const db = openDatabase(":memory:");
+  migrate(db);
   return { db, app: createApp(db) };
 }
 

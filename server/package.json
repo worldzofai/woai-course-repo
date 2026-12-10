@@ -12,7 +12,8 @@
     "db:reset": "node --disable-warning=ExperimentalWarning scripts/db-reset.js",
     "reset-db": "npm run db:reset",
     "db:schema": "node --disable-warning=ExperimentalWarning scripts/dump-schema.js",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "db:seed-many": "node --disable-warning=ExperimentalWarning scripts/seed-many.js"
   },
   "dependencies": {
     "express": "^5.3.0"
