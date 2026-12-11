@@ -5,3 +5,4 @@ author: Your Team
 provides_tools:
   - team_conventions
   - notes_db_summary
+provides_hooks: [post_tool_call]

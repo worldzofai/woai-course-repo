@@ -5,7 +5,7 @@ This branch is the course repo's `main` plus what you would have after Lesson 8.
 ## What's in it
 
 - `hermes-home/agent-hooks/log-commands.sh`: the shell hook script from Lesson 8.1, word for word
-- `hermes-home/plugins/notes-team/plugin.yaml` and `__init__.py`: version 1.1.0 from Lessons 7.5 and 7.6, plus Lesson 8.1's `log_tool` function, registered with `ctx.register_hook("post_tool_call", log_tool)` at the end of `register(ctx)`
+- `hermes-home/plugins/notes-team/plugin.yaml` and `__init__.py`: version 1.1.0 from Lessons 7.5 and 7.6, plus Lesson 8.1's `log_tool` function, registered with `ctx.register_hook("post_tool_call", log_tool)` at the end of `register(ctx)`, and the `provides_hooks: [post_tool_call]` line Lesson 8.1 adds to `plugin.yaml`
 
 ## How to use it
 
