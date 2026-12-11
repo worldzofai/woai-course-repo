@@ -4,13 +4,15 @@ This branch is the course repo's `main` plus the files the lab's "Before you sta
 
 ## What's in it
 
-Every file is copied word for word from the lesson that creates it.
+Every file is copied word for word from the lessons, including the fixes they give right after the code.
 
 - `.agents/skills/ship-feature/`: `SKILL.md`, `scripts/check.sh`, `references/pr-template.md` and `agents/openai.yaml` (Lesson 6.6)
 - `.agents/skills/release-notes/`: `SKILL.md` and `references/style.md` (Lesson 6.6)
 - `.codex/agents/reviewer.toml` (Lessons 7.1 and 7.5)
-- `.codex/hooks.json` and `.codex/hooks/test_gate.py` (Lesson 7.5)
-- `.codex/hooks/block_risky.py`, the longer guard from Lesson 7.4
+- `.codex/hooks/block_risky.py`, the longer guard from Lesson 7.4, with `--force(?!-)\b` so `git push --force-with-lease` isn't blocked
+- `.codex/hooks/context.py`, the session-context hook from Lesson 7.4
+- `.codex/hooks/test_gate.py` (Lesson 7.5), with `shell=(os.name == "nt")` on the npm call so the gate works on Windows
+- `.codex/hooks.json`: the guard from Lesson 7.3, the SessionStart hook from Lesson 7.4 and the Stop hook from Lesson 7.5, kept together as Lesson 7.5 says
 
 ## How to use it
 
@@ -28,5 +30,4 @@ Then start Codex from the repo root, trust the project, and review and trust bot
 ## Not in it
 
 - The pinned-notes feature and the `CHANGELOG.md` entry from Lesson 6.6. Your agent writes those.
-- `.codex/hooks/context.py` from Lesson 7.4. The `hooks.json` from Lesson 7.5 no longer uses it.
 - Anything in your home folder, such as the `notes-db` server from Lesson 8.1 in `~/.codex/config.toml`. Step 2 of the lab removes that copy anyway.

@@ -2,7 +2,7 @@
 import json, re, sys
 
 RULES = [
-    (r"git\s+push\b.*(--force\b|\s-f\b)", "force-push is not allowed. Use --force-with-lease after you pull."),
+    (r"git\s+push\b.*(--force(?!-)\b|\s-f\b)", "force-push is not allowed. Use --force-with-lease after you pull."),
     (r"\brm\s+-rf\s+(/|~|\$HOME)", "rm -rf on / or your home folder is not allowed."),
     (r"\bsqlite3\b.*prod", "Do not touch the production database. Use server/notes.db."),
 ]

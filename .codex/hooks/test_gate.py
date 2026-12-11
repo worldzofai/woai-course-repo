@@ -11,7 +11,7 @@ if not changed:
     sys.exit(0)
 
 counter = os.path.join(tempfile.gettempdir(), "codex-test-gate-" + data.get("session_id", "x"))
-result = subprocess.run(["npm", "test", "--silent"], capture_output=True, text=True)
+result = subprocess.run(["npm", "test", "--silent"], capture_output=True, text=True, shell=(os.name == "nt"))
 
 if result.returncode == 0:
     if os.path.exists(counter):
