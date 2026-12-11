@@ -1,0 +1,4 @@
+- Write for someone who uses the notes app, not for developers.
+- Start each line with a verb: "Add", "Fix", "Show".
+- No commit hashes, file names or ticket numbers.
+- Example: "Pinned notes now stay at the top of the list."
