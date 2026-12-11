@@ -1,0 +1,21 @@
+{
+  "block-dangerous": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          { "type": "command", "command": "./scripts/block-dangerous.sh" }
+        ]
+      }
+    ]
+  },
+  "session-context": {
+    "SessionStart": [ { "type": "command", "command": "./scripts/session-context.sh" } ]
+  },
+  "format-on-edit": {
+    "PostToolUse": [
+      { "matcher": "replace_file_content",
+        "hooks": [ { "type": "command", "command": "./scripts/format-changed.sh", "timeout": 60 } ] }
+    ]
+  }
+}
