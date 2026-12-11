@@ -3,7 +3,21 @@
     "PreToolUse": [
       {
         "matcher": "^Bash$",
-        "hooks": [{ "type": "command", "command": "python3 .codex/hooks/block_risky.py", "timeout": 30 }]
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .codex/hooks/block_risky.py",
+            "timeout": 30,
+            "statusMessage": "Checking command",
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [{ "type": "command", "command": "python3 .codex/hooks/context.py" }]
       }
     ],
     "Stop": [

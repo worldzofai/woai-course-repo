@@ -4,14 +4,17 @@ This branch is the course repo's `main` plus the team pieces this lab packages: 
 
 ## What's in it
 
-Every line is copied word for word from the lessons.
+Every line is copied word for word from the lessons, including the fixes they give right after the code.
 
 - `AGENTS.md`: the four sections from Lesson 2.4 (Commands, Conventions, Gotchas, Done means) and nothing else. Your own file from `/init` may have had more.
 - `server/AGENTS.md` (Lesson 2.3)
 - `.codex/rules/course-repo.rules`, the five-rule version from Lesson 3.6
 - `.agents/skills/ship-feature/` and `.agents/skills/release-notes/` (Lesson 6.6)
-- `.codex/agents/reviewer.toml`, `.codex/hooks.json` and `.codex/hooks/test_gate.py` (Lesson 7.5)
-- `.codex/hooks/block_risky.py`, the longer guard from Lesson 7.4
+- `.codex/agents/reviewer.toml` (Lessons 7.1 and 7.5)
+- `.codex/hooks/block_risky.py`, the longer guard from Lesson 7.4, with `--force(?!-)\b` so `git push --force-with-lease` isn't blocked
+- `.codex/hooks/context.py`, the session-context hook from Lesson 7.4
+- `.codex/hooks/test_gate.py` (Lesson 7.5), with `shell=(os.name == "nt")` on the npm call so the gate works on Windows
+- `.codex/hooks.json`: the guard from Lesson 7.3, the SessionStart hook from Lesson 7.4 and the Stop hook from Lesson 7.5, kept together as Lesson 7.5 says
 
 ## How to use it
 
