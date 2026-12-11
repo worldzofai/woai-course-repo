@@ -1,0 +1,10 @@
+prefix_rule(pattern = ["npm", "test"], decision = "allow",
+            justification = "Tests are safe to run any time")
+prefix_rule(pattern = ["npm", "run", "lint"], decision = "allow",
+            justification = "Linting is read-only")
+prefix_rule(pattern = ["git", "push"], decision = "prompt",
+            justification = "Pushing needs a human look")
+prefix_rule(pattern = ["npm", "publish"], decision = "forbidden",
+            justification = "This repo is never published")
+prefix_rule(pattern = ["rm", "-rf"], decision = "forbidden",
+            justification = "Never delete recursively")
