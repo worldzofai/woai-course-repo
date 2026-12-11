@@ -14,7 +14,7 @@ export default Plugin.define({
 
       const cwd = input.workdir ?? ctx.location.directory
       try {
-        await run("npm", ["test"], { cwd, timeout: 300_000 })
+        await run("npm test", { cwd, timeout: 300_000, shell: true })
       } catch (error) {
         const e = error as { stdout?: string; stderr?: string }
         const tail = `${e.stdout ?? ""}${e.stderr ?? ""}`.slice(-2000)

@@ -8,7 +8,7 @@ This branch is the course repo's `main` plus the tooling the capstone asks for f
 - `.opencode/agents/reviewer.md` and `.opencode/plugins/test-gate.ts` (Lab 7.6)
 - `.opencode/agents/ci-review.md`, `.github/prompts/review.md` and `.github/workflows/opencode-review.yml` (Lesson 11.2, committed in the Lesson 11.6 lab)
 
-Every file is copied word for word, with one exception: `ci-review.md` leaves out the lesson's first line, `<!-- .opencode/agents/ci-review.md -->`, which only names the file. OpenCode needs the front matter on the first line, or the agent loses its read-only rules.
+Every file is copied word for word, with two changes. `ci-review.md` leaves out the lesson's first line, `<!-- .opencode/agents/ci-review.md -->`, which only names the file: OpenCode needs the front matter on the first line, or the agent loses its read-only rules. And `test-gate.ts` runs `npm test` through a shell, the Windows fix Lab 7.6 gives right after its code: `await run("npm test", { cwd, timeout: 300_000, shell: true })`.
 
 ## How to use it
 
