@@ -1,0 +1,12 @@
+{
+  "block-dangerous": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          { "type": "command", "command": "./scripts/block-dangerous.sh" }
+        ]
+      }
+    ]
+  }
+}
