@@ -1,0 +1,36 @@
+# .github/workflows/opencode-review.yml
+name: opencode-review
+on: pull_request
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: npm install --global @opencode/cli
+      - name: Collect the diff
+        run: git diff "origin/${{ github.base_ref }}...HEAD" > pr.diff
+      - name: Review
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          opencode run --standalone --archived --agent ci-review \
+            --model "${{ vars.OPENCODE_MODEL }}" --file pr.diff --format json \
+            "$(cat .github/prompts/review.md)" > events.jsonl
+          jq -rj 'select(.type=="text") | .part.text' events.jsonl | sed '/^```/d' > review.json
+          jq -e '.verdict and (.findings | type == "array")' review.json
+      - name: Post the review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          jq -r '"## OpenCode review: \(.verdict)\n\n\(.summary)\n\n"
+                 + ([.findings[] | "- **\(.severity)** `\(.file):\(.line)` \(.issue)"] | join("\n"))' \
+            review.json > comment.md
+          gh pr comment "${{ github.event.pull_request.number }}" --body-file comment.md
